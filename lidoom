@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<head>
+<title>liberty doom</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Pixelated MS Sans Serif", Arial, sans-serif;
+  }
+
+  .bg {
+    height: 100vh;
+    background: linear-gradient(90deg, #000 0%, #000 1%, #4d4d4d 18%, #9a9a9a 30%, #d9d9d9 42%, #fff 50%, #d9d9d9 57%, #9a9a9a 70%, #4d4d4d 82%, #000 99%);
+  }
+
+  .gbox {
+    position: absolute;
+    right: 10px;
+    left: 10px;
+    bottom: 30px;
+    width: 1347px;
+    height: 100px;
+    background: #c8c8c8;
+    border: solid #000;
+    border-width: 1px 0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .black {
+    width: 17%;
+    height: 40%;
+    background: #000;
+  }
+
+  .t {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .text {
+    width: 185px;
+    height: 24px;
+    background: #fff;
+    border: none;
+    outline: none;
+    padding: 0 4px;
+    box-sizing: border-box;
+  }
+
+  .ok {
+    width: 40px;
+    height: 24px;
+    font-size: 15px;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+  <div class="bg">
+    <div class="gbox">
+      <div class="black"></div>
+      <div class="t">
+        <input type="text" class="text">
+        <button class="ok">ok</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
